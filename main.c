@@ -10,10 +10,9 @@ int main() {
     
     printf("\nStarting RFM69 telemetry transmission...\n");
     printf("Node ID: %d\n", NODE_ID);
-    printf("Transmit interval: 0.5 seconds\n");
     printf("Modulation: FSK (RFM69HW)\n\n");
     
-    // Main loop: send telemetry every 5 seconds
+    //
     while (true) {
         send_telemetry_packet(NODE_ID, packet_sequence);
         packet_sequence++;
