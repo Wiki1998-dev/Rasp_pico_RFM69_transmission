@@ -62,10 +62,7 @@ Please follow the official [Getting Started with Raspberry Pi Pico](https://proj
 ## How to Build and Flash
 
 1.  **Clone the Repository**:
-    ```bash
-    git clone <your-repo-url>
-    cd <your-repo-name>
-    ```
+    
 
 2.  **Set Pico SDK Path**: Make sure the `PICO_SDK_PATH` environment variable is correctly set.
     ```bash
